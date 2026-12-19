@@ -1,0 +1,6 @@
+{
+  "name": "Civil & Hydraulics Engineering Virtual Laboratory",
+  "description": "Interactive browser-based virtual laboratory for studying the characteristics and performance of an external gear pump under varying speed, pressure, and displacement conditions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
